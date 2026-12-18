@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pointwise — Ask about your screen on Mac</title>
+<meta name="description" content="Press F5 to ask ChatGPT about a visible question, see the suggested answer, and review it before typing. Free download for Intel and Apple silicon Macs.">
+<meta name="theme-color" content="#faf9f5">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./release.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+<symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.1 12.6c0-2.9 2.4-4.3 2.5-4.4-1.4-2.1-3.6-2.4-4.4-2.4-1.9-.2-3.6 1.1-4.5 1.1-.9 0-2.4-1.1-3.9-1-2 .1-3.8 1.2-4.9 3C-.2 12.6 1.4 18.1 3.4 21c1 1.4 2.1 3 3.7 2.9 1.5-.1 2.1-1 4-1s2.4 1 4.1 1 2.7-1.5 3.7-2.9c1.2-1.7 1.7-3.4 1.7-3.5-.1 0-3.5-1.3-3.5-4.9ZM14.2 3.9C15 2.9 15.6 1.5 15.5 0c-1.3.1-2.8.9-3.7 1.9-.8.9-1.5 2.4-1.3 3.8 1.4.1 2.8-.7 3.7-1.8Z" transform="translate(1 0)"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="focus" viewBox="0 0 24 24"><path d="M8 3H5q-2 0-2 2v3m13-5h3q2 0 2 2v3M3 16v3q0 2 2 2h3m8 0h3q2 0 2-2v-3"/><circle cx="12" cy="12" r="4"/></symbol>
+<symbol id="pointer" viewBox="0 0 24 24"><path d="M4 4l17 7-7 2 5 6-3 2-5-6-3 6Z"/></symbol>
+<symbol id="keys" viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="3"/><path d="M5 9h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1M5 12h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1m3.4 0h.1M8 15h8"/></symbol>
+</svg>
+<header class="wrap" id="top">
+<a class="brand" href="#top"><img src="./icon.svg" alt="" width="36" height="36">Pointwise</a>
+<nav aria-label="Main"><a href="#features">Features</a><a href="#install">Install</a><a href="https://github.com/microwave32/Pointwise">GitHub <svg><use href="#arrow"/></svg></a></nav>
+</header>
+<main>
+<section class="hero wrap">
+<div class="intro">
+<span class="tag"><i></i> Free Mac app <span>·</span> <b data-version>Community edition</b></span>
+<h1>Ask what’s on<br> <em>your screen.</em></h1>
+<p>Press <kbd>F5</kbd> to send a screenshot to ChatGPT. Pointwise shows you an answer and moves your cursor to the suggested choice.</p>
+<div class="actions"><a class="download" href="https://github.com/microwave32/Pointwise/releases/latest"><svg><use href="#apple"/></svg><span>Download for Mac</span></a><a class="how" href="#install">How to install <span>↓</span></a></div>
+<small>macOS 14+ &nbsp;·&nbsp; Apple silicon and Intel</small>
+</div>
+<div class="scene" role="img" aria-label="Example of Pointwise suggesting Mars and pointing at the correct answer without clicking.">
+<svg class="waves" viewBox="0 0 600 520" preserveAspectRatio="none" aria-hidden="true">
+<defs><path id="curve" d="M-90 280Q70 160 240 395T690 160"/><g id="lines"><use href="#curve"/><use href="#curve" y="12"/><use href="#curve" y="24"/><use href="#curve" y="36"/><use href="#curve" y="48"/><use href="#curve" y="60"/></g></defs>
+<use href="#lines"/><use href="#lines" y="72"/><use href="#lines" y="144"/><use href="#lines" transform="rotate(180 300 260)"/><use href="#lines" transform="rotate(180 300 260)" y="72"/>
+</svg>
+<div class="quiz">
+<div class="traffic"><i></i><i></i><i></i></div>
+<div class="question"><span>ASTRONOMY &nbsp; / &nbsp; 01</span><strong>Which planet is known as the Red Planet?</strong>
+<div class="choices"><div>Venus</div><div class="match">Mars</div><div>Jupiter</div><div>Mercury</div></div>
+</div></div>
+<svg class="cursor" viewBox="0 0 64 72" aria-hidden="true"><path fill="#5141e5" stroke="#fff" stroke-linejoin="round" stroke-width="4" d="M5 4 57 35 33 38 45 60 33 67 21 44 6 61Z"/></svg>
+<div class="answer"><img src="./icon.svg" alt=""><div><b>Pointwise</b><p>Mars gets its red color from iron oxide in the dust on its surface.</p></div></div>
+</div>
+</section>
+<section class="wrap features" id="features">
+<h2>From question to answer</h2>
+<div class="grid">
+<article><svg><use href="#focus"/></svg><h3>Capture with F5</h3><p>Show one question and its choices. Capture sends the full display under your pointer to OpenAI, so hide private content first.</p></article>
+<article><svg><use href="#pointer"/></svg><h3>Point without clicking</h3><p>When Pointwise finds a matching choice, it moves your cursor there. Check the suggestion before you click.</p></article>
+<article><svg><use href="#keys"/></svg><h3>Review and type</h3><p>Edit or copy the response. Focus a text field and press <kbd>⇧ F5</kbd> to type it. Press <kbd>F5</kbd> to stop. You decide when to submit.</p></article>
+</div>
+</section>
+<section class="install" id="install"><div class="wrap setup">
+<div><h2>Install Pointwise</h2>
+<p>Free to download. Bring your own ChatGPT account with Codex access or an OpenAI API key.</p>
+<a class="download" href="https://github.com/microwave32/Pointwise/releases/latest"><svg><use href="#apple"/></svg><span>Download for Mac</span></a>
+<a class="release" href="https://github.com/microwave32/Pointwise/releases/latest">Release notes &amp; checksum <svg><use href="#arrow"/></svg></a>
+</div>
+<ol>
+<li><h3>Open the DMG</h3><p>Drag Pointwise into Applications. The universal app requires macOS Sonoma 14 or later. It’s been tested on Intel hardware. Apple silicon testing is pending.</p>
+<p class="warning">This community build is ad hoc signed and unnotarized. macOS may block it. Only open software you trust. <a href="https://support.apple.com/en-us/102445">Read Apple’s guidance</a>.</p></li>
+<li><h3>Choose a connection</h3><p>Sign in through the <a href="https://developers.openai.com/codex/cli/">Codex CLI</a> or enter your own API key in Pointwise. It’s saved in macOS Keychain. Codex limits or separate API charges apply.</p></li>
+<li><h3>Enable the permissions you need</h3><p>In System Settings → Privacy &amp; Security, allow Screen Recording for capture. Enable Accessibility only if you want typing. Reopen Pointwise if prompted.</p></li>
+</ol></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><img src="./icon.svg" alt="" width="26" height="26">Pointwise</a><a href="https://github.com/microwave32/Pointwise#privacy-and-permissions">Privacy</a><a href="https://github.com/microwave32/Pointwise/issues">Report an issue <svg><use href="#arrow"/></svg></a></footer>
+</body></html>

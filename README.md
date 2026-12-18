@@ -2,7 +2,7 @@
 
 Pointwise is a free Mac app that answers a question visible on your screen. Review the response in an editable window, copy it, or point to an available answer choice. Use it only where screen capture and AI assistance are permitted.
 
-[Download Pointwise 1.4 for Mac](https://github.com/microwave32/Pointwise/releases/download/v1.4/Pointwise-1.4-Community-Universal.dmg) · [SHA-256 checksum](https://github.com/microwave32/Pointwise/releases/download/v1.4/Pointwise-1.4-Community-Universal.dmg.sha256)
+[Website](https://microwave32.github.io/Pointwise/) · [Download Pointwise 1.4 for Mac](https://github.com/microwave32/Pointwise/releases/download/v1.4/Pointwise-1.4-Community-Universal.dmg) · [SHA-256 checksum](https://github.com/microwave32/Pointwise/releases/download/v1.4/Pointwise-1.4-Community-Universal.dmg.sha256)
 
 ## Installation
 
