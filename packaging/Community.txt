@@ -1,0 +1,8 @@
+Pointwise 1.4 • Community build
+macOS 14 or later • Apple silicon and Intel
+
+This download is ad hoc signed. It has no Apple Developer ID signature or notarization ticket. macOS may block it. Only install software from a source you trust. Verify the checksum against the publisher’s original release. If you prefer, review the source and build locally. Do not disable Gatekeeper.
+
+Drag Pointwise into Applications. Choose ChatGPT via the installed Codex CLI or use your own OpenAI API key. API charges are separate. Pointwise stores the key in macOS Keychain.
+
+F5 sends a screenshot of the entire display under the pointer to OpenAI. Hide sensitive content first. Codex mode temporarily stores the capture on disk. Screen Recording is needed to capture. Accessibility is optional for typing with Shift + F5. Review any answers before using them. Press F5 to stop. Use only where authorized.

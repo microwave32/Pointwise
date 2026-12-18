@@ -1,0 +1,11 @@
+.DS_Store
+*.app/
+*.dmg
+*.log
+dist/
+.build/
+.env*
+*.p8
+*.p12
+*.key
+*.mobileprovision
