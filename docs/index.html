@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#faf9f5">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./style.css">
+<script defer src="./gallery.js"></script>
 <script defer src="./release.js"></script>
 </head>
 <body>
@@ -20,7 +21,7 @@
 </svg>
 <header class="wrap" id="top">
 <a class="brand" href="#top"><img src="./icon.svg" alt="" width="36" height="36">Pointwise</a>
-<nav aria-label="Main"><a href="#features">Features</a><a href="#install">Install</a><a href="https://github.com/microwave32/Pointwise">GitHub <svg><use href="#arrow"/></svg></a></nav>
+<nav aria-label="Main"><a href="#demo">Demo</a><a href="#features">Features</a><a href="#install">Install</a><a href="https://github.com/microwave32/Pointwise">GitHub <svg><use href="#arrow"/></svg></a></nav>
 </header>
 <main>
 <section class="hero wrap">
@@ -28,7 +29,7 @@
 <span class="tag"><i></i> Free Mac app <span>·</span> <b data-version>Community edition</b></span>
 <h1>Ask what’s on<br> <em>your screen.</em></h1>
 <p>Press <kbd>F5</kbd> to send a screenshot to ChatGPT. Pointwise shows you an answer and moves your cursor to the suggested choice.</p>
-<div class="actions"><a class="download" href="https://github.com/microwave32/Pointwise/releases/latest"><svg><use href="#apple"/></svg><span>Download for Mac</span></a><a class="how" href="#install">How to install <span>↓</span></a></div>
+<div class="actions"><a class="download" href="https://github.com/microwave32/Pointwise/releases/latest"><svg><use href="#apple"/></svg><span>Download for Mac</span></a><a class="how" href="#demo"><span aria-hidden="true">▶</span> Watch demo</a></div>
 <small>macOS 14+ &nbsp;·&nbsp; Apple silicon and Intel</small>
 </div>
 <div class="scene" role="img" aria-label="Example of Pointwise suggesting Mars and pointing at the correct answer without clicking.">
@@ -52,6 +53,27 @@
 <article><svg><use href="#pointer"/></svg><h3>Point without clicking</h3><p>When Pointwise finds a matching choice, it moves your cursor there. Check the suggestion before you click.</p></article>
 <article><svg><use href="#keys"/></svg><h3>Review and type</h3><p>Edit or copy the response. Focus a text field and press <kbd>⇧ F5</kbd> to type it. Press <kbd>F5</kbd> to stop. You decide when to submit.</p></article>
 </div>
+</section>
+<section id="demo" class="wrap demo" aria-labelledby="demo-title">
+<h2 id="demo-title">See Pointwise in action</h2>
+<p>A 20-second animated walkthrough with a sample question.</p>
+<div class="showcase">
+<div>
+<video controls playsinline preload="metadata" width="1440" height="900" poster="./media/poster.jpg" aria-label="Pointwise walkthrough with on-screen instructions" aria-describedby="summary">
+<source src="./media/pointwise.mp4" type="video/mp4">
+<a href="./media/pointwise.mp4">Watch the walkthrough (MP4)</a>
+</video>
+<details><summary>Text version of the demo</summary>
+<p id="summary">Connect through Codex or use an API key. Hide private content and press F5 to capture the display. In the example, Pointwise identifies Mars as the Red Planet and moves the pointer to Mars without clicking. Review the explanation, then edit or copy it. To type the response, focus a text field and press Shift + F5. Press F5 to stop.</p>
+</details>
+</div>
+<div class="shots" aria-label="Pointwise screenshots">
+<a href="./media/connect.png"><img src="./media/connect.png" alt="Pointwise welcome screen with ChatGPT and API key options" width="1240" height="1080" loading="lazy"><span>Sign in<small>Choose a connection</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<a href="./media/review.png"><img src="./media/review.png" alt="The answer editor showing why Mars appears red, with Copy and Clear buttons" width="1240" height="1080" loading="lazy"><span>Review an answer<small>Edit, copy or clear</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+<a href="./media/typing.png"><img src="./media/typing.png" alt="Pointwise in dark mode showing typing progress and the Stop button" width="1240" height="1080" loading="lazy"><span>Follow typing<small>Track progress in dark mode</small></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</div>
+</div>
+<dialog aria-label="Enlarged screenshot"><form method="dialog"><button autofocus>Close ×</button></form><img alt=""></dialog>
 </section>
 <section class="install" id="install"><div class="wrap setup">
 <div><h2>Install Pointwise</h2>
